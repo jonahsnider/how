@@ -9,7 +9,7 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-      - uses: fish-shop/install-fish-shell@f8eb0310b6f6736a251a48384dd8096bba1871b9 # v2
+      - uses: fish-shop/install-fish-shell@cfb62e5dbce0a757330639ba20444601dd671cf6 # v2
       - uses: fish-shop/install-plugin@20e60d7c76865cdc5bf8625bdd78f8e2cb344b57 # v2
         with:
           plugin-manager: fisher
