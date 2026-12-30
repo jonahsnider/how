@@ -16,7 +16,7 @@ jobs:
           plugins: .
       - parallel:
           - uses: fish-shop/syntax-check@3f366c3c7ed419325196e347c6e0cd9c67298090 # v2
-          - uses: fish-shop/indent-check@55452dd115764502cbf2ecaba3984b93b2d205f7 # v2
+          - uses: fish-shop/indent-check@7cc7d7cc996217e4f87bcf3a30a387b95736325a # v2
           - uses: fish-shop/run-fishtape-tests@21607b446b0f1ee52dfafc89f805b7fdd7ddf2f5 # v2
             with:
               patterns: tests/**.fish
