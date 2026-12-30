@@ -15,7 +15,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
       - name: Install Fish shell
-        uses: fish-shop/install-fish-shell@cfb62e5dbce0a757330639ba20444601dd671cf6 # v2
+        uses: fish-shop/install-fish-shell@3166f600016fd7836f00c1f0532086a6004087a5 # v2
 
       - name: Fix formatting
         run: fish_indent --write **/*.fish
